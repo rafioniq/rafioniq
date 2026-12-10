@@ -552,11 +552,11 @@ Tools designed to support your educational market research.
 </div>
 
 <span className="rounded-full border border-white/[0.07] bg-white/[0.025] px-4 py-2 text-xs text-gray-400">
-03 Available Tools
+04 Available Tools
 </span>
 </div>
 
-<div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+<div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
 {tools.map((tool, index) => (
 <Link
 key={tool.name}
@@ -594,6 +594,40 @@ Open Tool
 </div>
 </Link>
 ))}
+<Link
+href="/assistant"
+className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/[0.07] bg-gradient-to-br from-[#1b1e23] to-[#101114] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#d4b36b]/40 hover:shadow-xl hover:shadow-[#d4b36b]/[0.05]"
+>
+<div className="absolute -right-10 -top-10 h-32 w-32 rounded-full bg-[#d4b36b]/[0.035] blur-2xl transition group-hover:bg-[#d4b36b]/10" />
+
+<div className="relative flex items-center justify-between">
+<span className="flex h-12 w-12 items-center justify-center rounded-xl border border-[#d4b36b]/20 bg-[#d4b36b]/[0.08] text-2xl text-[#e2c17c]">
+✦
+</span>
+<span className="text-xs font-medium tracking-widest text-gray-600">
+04
+</span>
+</div>
+
+<div className="relative mt-6 flex-1">
+<h3 className="text-lg font-bold text-white transition group-hover:text-[#e2c17c]">
+RAFIONIQ AI Assistant
+</h3>
+
+<p className="mt-3 text-sm leading-6 text-gray-500">
+Your educational AI companion for market knowledge, financial concepts and platform guidance.
+</p>
+</div>
+
+<div className="relative mt-7 flex items-center justify-between border-t border-white/[0.07] pt-5">
+<span className="text-xs font-semibold text-[#d4b36b]">
+Open Assistant
+</span>
+<span className="text-[#d4b36b] transition-transform duration-300 group-hover:translate-x-1">
+→
+</span>
+</div>
+</Link>
 </div>
 </section>
 
