@@ -6,3 +6,4 @@ build/
 .vercel/
 *.pem
 desktop.ini
+env.local
